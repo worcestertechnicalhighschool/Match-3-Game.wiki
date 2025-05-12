@@ -7,4 +7,15 @@ Matching Mayhem has a Worcester Technical High School (WTHS) theme in order to m
 
 This game is heavily inspired by the Bejeweled and Candy Crush games. 
 # What is the purpose of Matching Mayhem?
-The purpose of Matching Mayhem is that it's used for the students' entertainment and to give them the opportunity to use and earn eagle bucks. 
+The purpose of Matching Mayhem is that it's used for the students' entertainment and to give them the opportunity to use and earn eagle bucks. I took note of the other game genres the other seniors did, and my game was made for students who enjoy solving problems, puzzles, or playing match 3s in general.
+# Developers/Credits
+## Main Developers
+### Jiovanni Velasquez (Programmer & Team Lead of 2024-25 School Year, Class of 2025)
+Hello, my name is Jiovanni (With a J, NOT A G!!!) and I came up with the idea of having a match 3 game come to life with this project, since I really like playing match 3 games like Bejeweled. Funny story on how this project came to life is that, my team was working on a different game called "Card Game" for quarter 1. Yeah we didn't have a name for that and the project didn't go anywhere so Mr. Leboeuf ended up putting the project on hold. We were also assigned a personal project at the time and Matching Mayhem was my personal project, until Quarter 2 where it turned into my team's project due to no progress being made for our card game.
+### Jamesedwin Chenevert (Level Developer, Class of 2026)
+Hello, my name is Jamesedwin Chenevert i am the Level designer for the game. Throughout Matching Mayhem's process i was at first learning how to create the game and levels but i got moved over to being a level designer for the game and ensuring that there are some pretty complicated levels but obviously not too complicated because this game is only meant to be played for 1 minute from every person during lunch and i will continue to make levels for the game until i graduate or get tasked to do something else.
+### Jayden Anokye (Unknown, Class of 2027)
+## Other Credits
+Jonathan Delgado (Class of 2025) | Helped me set up multiple prefabs for the game, helped with having prefabs within prefabs, and fixed certain bugs for me.
+
+Jack Milewski (Class of 2026) | Made the Background.cs script and set up the background behavior in the levels during gameplay.
