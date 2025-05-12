@@ -15,6 +15,7 @@ Hello, my name is Jiovanni (With a J, NOT A G!!!) and I came up with the idea of
 ### Jamesedwin Chenevert (Level Developer, Class of 2026)
 Hello, my name is Jamesedwin Chenevert i am the Level designer for the game. Throughout Matching Mayhem's process i was at first learning how to create the game and levels but i got moved over to being a level designer for the game and ensuring that there are some pretty complicated levels but obviously not too complicated because this game is only meant to be played for 1 minute from every person during lunch and i will continue to make levels for the game until i graduate or get tasked to do something else.
 ### Jayden Anokye (Unknown, Class of 2027)
+Hello and such
 ## Other Credits
 Jonathan Delgado (Class of 2025) | Helped me set up multiple prefabs for the game, helped with having prefabs within prefabs, and fixed certain bugs for me.
 
