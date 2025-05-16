@@ -25,4 +25,8 @@ After you've downloaded Unity Hub, the following links are here to help you get 
 
 [Unity C# Tutorials](https://youtube.com/playlist?list=PLFgjYYTq6xyhtVK6VzLiFe3pmBu-XSNlX&si=eZJHoGtn1mTueG1y)
 
-> This playlist goes in depth about how to use C# in Unity since this
+> This playlist goes in depth about how to use C# in Unity since C# is Unity's native programming language.
+
+[Creating a Match 3 Game in Unity](https://youtube.com/playlist?list=PL4vbr3u7UKWrxEz75MqmTDd899cYAvQ_B&si=P-VqTD49TD-ExJrp)
+
+> This playlist is vital for understand the development of Matching Mayhem. It goes over everything that is already developed in this game so that way you can understand how to do it.
