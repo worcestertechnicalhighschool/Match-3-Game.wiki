@@ -1,3 +1,17 @@
 # New Member Recruits
 This page specifically helps any newly recruited teammate how to get started on working on Matching Mayhem.
 # Downloading Unity
+Before going to Unity's website, check to make sure if Unity is already downloaded. You can check this by typing in "Unity Hub" in your device's application search bar. If Unity is already installed, then you may skip this step. If not already installed, then follow these steps.
+### Go to [https://unity.com/](https://unity.com/) and click download.
+![image](https://github.com/user-attachments/assets/b0ce606e-d795-4c21-871f-8f1bd11f1f59)
+
+You should be redirected to this page. Make sure you're downloading the correct machine version of Unity Hub. Click on the download button for your machine.
+![image](https://github.com/user-attachments/assets/0dd39ff6-cb75-4bd0-bb8e-38c5047d50a7)
+
+A new file should be called "UnityHubSetup" on your machine.
+
+![image](https://github.com/user-attachments/assets/178c2e4c-0da0-47d2-a581-2d777a895378)
+
+![image](https://github.com/user-attachments/assets/00b489e8-9146-4805-879b-032ee5924a51)
+
+Click on UnityHubSetup and you may need administrative permissions to download Unity Hub. If so, ask a shop instructor so they can fill in the admin password and the installation will occur afterwards.
