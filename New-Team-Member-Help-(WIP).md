@@ -15,3 +15,14 @@ A new file should be called "UnityHubSetup" on your machine.
 ![image](https://github.com/user-attachments/assets/00b489e8-9146-4805-879b-032ee5924a51)
 
 Click on UnityHubSetup and you may need administrative permissions to download Unity Hub. If so, ask a shop instructor so they can fill in the admin password and the installation will occur afterwards.
+
+# Learning Unity
+After you've downloaded Unity Hub, the following links are here to help you get started in learning about Unity. You'll need to know how to use Unity editor, how to use Unity's download manager, how to learn C# (Unity's native programming language), and other things. These videos are a bit long, but they're necessary for you knowledge so you can understand what to do in Unity.
+
+[Unity Beginner Tutorials: Brackeys](https://youtube.com/playlist?list=PLPV2KyIb3jR5QFsefuO2RlAgWEz6EvVi6&si=LcTRqLl9ZPWs1vOW)
+
+> This playlist should be the first ever thing you do before you dive right in to Unity and not knowing what to do. Everything Unity has to offer is right here in this playlist.
+
+[Unity C# Tutorials](https://youtube.com/playlist?list=PLFgjYYTq6xyhtVK6VzLiFe3pmBu-XSNlX&si=eZJHoGtn1mTueG1y)
+
+> hi
