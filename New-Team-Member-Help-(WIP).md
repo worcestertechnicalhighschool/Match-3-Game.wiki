@@ -25,4 +25,4 @@ After you've downloaded Unity Hub, the following links are here to help you get 
 
 [Unity C# Tutorials](https://youtube.com/playlist?list=PLFgjYYTq6xyhtVK6VzLiFe3pmBu-XSNlX&si=eZJHoGtn1mTueG1y)
 
-> hi
+> This playlist goes in depth about how to use C# in Unity since this
