@@ -1,7 +1,7 @@
 # Overview
 This script is used for the breakable tiles in some levels. It determines the "hit points" of the breakable tiles, updates the goal for the level upon destruction of the breakable tile, and an unused interaction that causes the breakable tiles with 2 or more hit points to become more opaque the more it takes damage.
 # Requirements
-This script has no variables. However, the BreakableTile, Lock Tile, and Tile Background prefabs use this script.
+The BreakableTile, Lock Tile, and Tile Background prefabs use this script because you need to match over them in order to destroy them (Except for Tile Background).
 
 ![image](https://github.com/user-attachments/assets/e6665329-0590-4bbf-ba59-98116e1d0d65)
 ![image](https://github.com/user-attachments/assets/90ef7ebf-a1a9-4b66-95f3-02c136c05801)
